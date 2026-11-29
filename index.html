@@ -1,66 +1,203 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Toko Aksesoris</title>
+  <title>ACCESSORY STORE | Premium Gadget Accessories</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <!-- Ganti teks jadi logo -->
-  <div class="page-header">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQamcJEyyFh06B7EKlKt09_X_Xx2NI3FnddYQ&s" alt="Toko Aksesoris Logo" class="logo">
+<header class="navbar">
+  <div class="brand">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQamcJEyyFh06B7EKlKt09_X_Xx2NI3FnddYQ&s" alt="Logo">
+    <span>ACCESSORY<span class="blue">STORE.</span></span>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Produk</a>
+    <a href="#about">Tentang Kami</a>
+  </nav>
+
+  <a href="#products" class="nav-button">Belanja Sekarang ↗</a>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="tag">✦ PREMIUM GADGET ACCESSORIES</span>
+    <h1>Upgrade Your<br>Phone <span>Style.</span></h1>
+    <p>
+      Temukan aksesoris smartphone terbaik dengan
+      desain premium, perlindungan maksimal, dan harga
+      yang bersahabat.
+    </p>
+    <a href="#products" class="primary-button">Jelajahi Produk →</a>
+
+    <div class="stats">
+      <div><strong>100%</strong><small>Quality Product</small></div>
+      <div><strong>Premium</strong><small>Modern Design</small></div>
+      <div><strong>Fast</strong><small>Order via WhatsApp</small></div>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://slimcase.id/cdn/shop/files/15-unique-one-side-3.png?v=1749536779&width=4000" alt="Premium phone case">
+    <div class="floating-card">
+      <span>✦ BEST SELLER</span>
+      <strong>Phone Case Collection</strong>
+    </div>
+  </div>
+</section>
+
+<section class="products-section" id="products">
+  <div class="section-heading">
+    <div>
+      <span class="tag">OUR COLLECTION</span>
+      <h2>Produk <span>Pilihan</span></h2>
+      <p>Temukan aksesoris favorit untuk smartphone kamu.</p>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <input type="text" id="search" placeholder="Cari produk...">
+    <select id="category">
+      <option value="all">Semua Produk</option>
+      <option value="case">Phone Case</option>
+      <option value="screen">Screen Protector</option>
+    </select>
   </div>
 
   <div class="product-grid">
 
-    <!-- iPhone 11 Case -->
-    <div class="product-card">
-      <img src="https://images.tokopedia.net/img/cache/700/VqbcmM/2023/5/12/2a308402-9eff-4353-874d-181838978c02.jpg" alt="Case iPhone 11">
-      <h2>Case iPhone 11</h2>
-      <div class="price">Rp30.000</div>
-      <p>Case pelindung elegan untuk iPhone 11.</p>
-      <a class="buy-button" href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20beli%20case%20iPhone%2011" target="_blank">Beli Sekarang</a>
-    </div>
+    <article class="product-card" data-category="case" data-name="case iphone 11">
+      <div class="product-image">
+        <span class="product-label">POPULAR</span>
+        <img src="https://images.tokopedia.net/img/cache/700/VqbcmM/2023/5/12/2a308402-9eff-4353-874d-181838978c02.jpg" alt="Case iPhone 11">
+      </div>
+      <div class="product-info">
+        <small>PHONE CASE</small>
+        <h3>Case iPhone 11</h3>
+        <p>Case pelindung elegan untuk iPhone 11.</p>
+        <div class="product-bottom">
+          <strong>Rp30.000</strong>
+          <button onclick="buy('Case iPhone 11','30.000')">Beli ↗</button>
+        </div>
+      </div>
+    </article>
 
-    <!-- iPhone 13 Case -->
-    <div class="product-card">
-      <img src="https://static.jakmall.id/2022/06/images/products/a25de1/detail/case-iphone-13-hybrid-chrome-transparant-clear-casing.jpg" alt="Case iPhone 13">
-      <h2>Case iPhone 13</h2>
-      <div class="price">Rp35.000</div>
-      <p>Case kuat dan stylish untuk iPhone 13.</p>
-      <a class="buy-button" href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20beli%20case%20iPhone%2013" target="_blank">Beli Sekarang</a>
-    </div>
+    <article class="product-card" data-category="case" data-name="case iphone 13">
+      <div class="product-image">
+        <span class="product-label">BEST CHOICE</span>
+        <img src="https://static.jakmall.id/2022/06/images/products/a25de1/detail/case-iphone-13-hybrid-chrome-transparant-clear-casing.jpg" alt="Case iPhone 13">
+      </div>
+      <div class="product-info">
+        <small>PHONE CASE</small>
+        <h3>Case iPhone 13</h3>
+        <p>Case kuat dan stylish untuk iPhone 13.</p>
+        <div class="product-bottom">
+          <strong>Rp35.000</strong>
+          <button onclick="buy('Case iPhone 13','35.000')">Beli ↗</button>
+        </div>
+      </div>
+    </article>
 
-    <!-- iPhone 15 Case -->
-    <div class="product-card">
-      <img src="https://slimcase.id/cdn/shop/files/15-unique-one-side-3.png?v=1749536779&width=4000" alt="Case iPhone 15">
-      <h2>Case iPhone 15</h2>
-      <div class="price">Rp40.000</div>
-      <p>Case premium untuk iPhone 15 dengan perlindungan maksimal.</p>
-      <a class="buy-button" href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20beli%20case%20iPhone%2015" target="_blank">Beli Sekarang</a>
-    </div>
+    <article class="product-card" data-category="case" data-name="case iphone 15">
+      <div class="product-image">
+        <span class="product-label">PREMIUM</span>
+        <img src="https://slimcase.id/cdn/shop/files/15-unique-one-side-3.png?v=1749536779&width=4000" alt="Case iPhone 15">
+      </div>
+      <div class="product-info">
+        <small>PHONE CASE</small>
+        <h3>Case iPhone 15</h3>
+        <p>Case premium dengan perlindungan maksimal.</p>
+        <div class="product-bottom">
+          <strong>Rp40.000</strong>
+          <button onclick="buy('Case iPhone 15','40.000')">Beli ↗</button>
+        </div>
+      </div>
+    </article>
 
-    <!-- Tempered Glass Clear -->
-    <div class="product-card">
-      <img src="https://www.cassionstore.id/cdn/shop/files/H8ea61df70597426c815beb1350500da1v_1024x1024.jpg?v=1725350025" alt="Tempered Glass Clear">
-      <h2>Tempered Glass Clear</h2>
-      <div class="price">Rp15.000</div>
-      <p>Pelindung layar bening untuk semua tipe iPhone.</p>
-      <a class="buy-button" href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20beli%20tempered%20glass%20clear" target="_blank">Beli Sekarang</a>
-    </div>
+    <article class="product-card" data-category="screen" data-name="tempered glass clear">
+      <div class="product-image">
+        <img src="https://www.cassionstore.id/cdn/shop/files/H8ea61df70597426c815beb1350500da1v_1024x1024.jpg?v=1725350025" alt="Tempered Glass Clear">
+      </div>
+      <div class="product-info">
+        <small>SCREEN PROTECTOR</small>
+        <h3>Tempered Glass Clear</h3>
+        <p>Pelindung layar bening untuk smartphone.</p>
+        <div class="product-bottom">
+          <strong>Rp15.000</strong>
+          <button onclick="buy('Tempered Glass Clear','15.000')">Beli ↗</button>
+        </div>
+      </div>
+    </article>
 
-    <!-- Tempered Glass Spy -->
-    <div class="product-card">
-      <img src="https://images.tokopedia.net/img/cache/700/hDjmkQ/2022/6/3/c891500b-cd09-429c-a180-205eedcda5a3.jpg" alt="Tempered Glass Spy">
-      <h2>Tempered Glass Spy</h2>
-      <div class="price">Rp20.000</div>
-      <p>Pelindung layar anti-intip, menjaga privasi Anda.</p>
-      <a class="buy-button" href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20beli%20tempered%20glass%20spy" target="_blank">Beli Sekarang</a>
-    </div>
+    <article class="product-card" data-category="screen" data-name="tempered glass spy">
+      <div class="product-image">
+        <span class="product-label">POPULAR</span>
+        <img src="https://images.tokopedia.net/img/cache/700/hDjmkQ/2022/6/3/c891500b-cd09-429c-a180-205eedcda5a3.jpg" alt="Tempered Glass Spy">
+      </div>
+      <div class="product-info">
+        <small>SCREEN PROTECTOR</small>
+        <h3>Tempered Glass Spy</h3>
+        <p>Pelindung layar anti-intip untuk privasi.</p>
+        <div class="product-bottom">
+          <strong>Rp20.000</strong>
+          <button onclick="buy('Tempered Glass Spy','20.000')">Beli ↗</button>
+        </div>
+      </div>
+    </article>
 
   </div>
+  <p id="empty" hidden>Produk tidak ditemukan.</p>
+</section>
+
+<section class="about" id="about">
+  <span class="tag">WHY CHOOSE US?</span>
+  <h2>Aksesoris Berkualitas,<br><span>Harga Bersahabat.</span></h2>
+  <p>Kami menyediakan berbagai aksesoris smartphone untuk menunjang gaya dan melindungi perangkat kesayanganmu.</p>
+</section>
+
+<footer>
+  <h3>ACCESSORY<span class="blue">STORE.</span></h3>
+  <p>© 2026 Accessory Store. All Rights Reserved.</p>
+</footer>
+
+<script>
+  const search = document.getElementById('search');
+  const category = document.getElementById('category');
+  const cards = document.querySelectorAll('.product-card');
+
+  function filterProducts() {
+    const keyword = search.value.toLowerCase();
+    const selected = category.value;
+    let visible = 0;
+
+    cards.forEach(card => {
+      const matchName = card.dataset.name.includes(keyword);
+      const matchCategory = selected === 'all' || card.dataset.category === selected;
+      const show = matchName && matchCategory;
+
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+
+    document.getElementById('empty').hidden = visible !== 0;
+  }
+
+  search.addEventListener('input', filterProducts);
+  category.addEventListener('change', filterProducts);
+
+  function buy(product, price) {
+    const phone = '6281234567890';
+    const message = `Halo, saya ingin membeli ${product} dengan harga Rp${price}. Apakah stok masih tersedia?`;
+    window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, '_blank');
+  }
+</script>
 
 </body>
 </html>
